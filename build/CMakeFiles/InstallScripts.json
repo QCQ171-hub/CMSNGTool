@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/cpp/cms-ng/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
